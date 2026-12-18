@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "2.6.2",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v2.6.2/LePie-v2.6.2.apk",
-  "changelog": "樂派 LePie v2.6.2 同屏控制第二層自動點擊修復：\n1. 優先嘗試直開第二層 MirrorControlActivity\n2. 修復第一層設定副標題誤觸 QR 關鍵字導致提早結束任務的問題\n3. 新增主動輪詢與 dispatchGesture 真實座標手勢點擊「同屏控制」與自動上滑翻頁"
+  "versionCode": 22,
+  "versionName": "2.7.0",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v2.7.0/LePie-v2.7.0.apk",
+  "changelog": "樂派 LePie v2.7.0 雙神級車機功能整合：\n1. 新增「邊緣手勢導航」（可自由開關，徹底取代原廠懸浮小白球：左右邊緣往內滑＝返回、底邊上滑＝回首頁、底邊長滑＝多工）\n2. 新增「Google 地圖一鍵 3D 行車模式」（免設目的地直進 3D 隨車頭旋轉視角，支援獨立快捷圖示與預設開關）"
 }
