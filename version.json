@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "2.8.0",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v2.8.0/LePie-v2.8.0.apk",
-  "changelog": "樂派 LePie v2.8.0 細節體驗大升級：\n1. 新安裝／移除 App 自動即時刷新列表，免重開機秒出現\n2. GPS 車速表新增 5 秒無訊號自動歸零與 < 3 km/h 停車漂移濾波\n3. 點擊音樂卡片封面／歌名直接跳回播放中的音樂 App，並自動縮放封面至 256px 節省記憶體"
+  "versionCode": 27,
+  "versionName": "2.9.0",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v2.9.0/LePie-v2.9.0.apk",
+  "changelog": "樂派 LePie v2.9.0 專屬儀式感與售後神助手：\n1. 新增「自訂愛車銘牌文字」（設定 → 視覺樣式），低調呈現於頂部狀態列\n2. 新增「系統健康自檢面板」（4 顆綠/紅燈號一眼確認無障礙、歌名讀取、GPS 與防死當守護，點紅燈直跳授權）\n3. 新增「一鍵切回原廠桌面」快速鍵，售後與日常切換零負擔"
 }
