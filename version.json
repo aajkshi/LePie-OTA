@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "2.7.0",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v2.7.0/LePie-v2.7.0.apk",
-  "changelog": "樂派 LePie v2.7.0 雙神級車機功能整合：\n1. 新增「邊緣手勢導航」（可自由開關，徹底取代原廠懸浮小白球：左右邊緣往內滑＝返回、底邊上滑＝回首頁、底邊長滑＝多工）\n2. 新增「Google 地圖一鍵 3D 行車模式」（免設目的地直進 3D 隨車頭旋轉視角，支援獨立快捷圖示與預設開關）"
+  "versionCode": 23,
+  "versionName": "2.7.1",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v2.7.1/LePie-v2.7.1.apk",
+  "changelog": "樂派 LePie v2.7.1 穩定性急修：\n1. 徹底修復回到首頁或畫面重繪時，大視窗虛擬螢幕自動呼叫 startActivity 導致莫名彈出 Google 地圖／App 的問題\n2. 預設改為手動點擊大視窗才開啟 App，並省去非特權環境建立無效虛擬螢幕的記憶體與 GPU 消耗"
 }
