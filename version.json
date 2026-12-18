@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "2.7.2",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v2.7.2/LePie-v2.7.2.apk",
-  "changelog": "樂派 LePie v2.7.2 預設桌面防死當重大穩定修復：\n1. 將 App 圖示掃描、全域 DSP 初始化與開機音質恢復全部移至背景執行緒，徹底消除開機當預設桌面時的主執行緒阻塞與 ANR 死當\n2. 移除 Android 15/16 開機背景 FGS 衝突與 clearTaskOnLaunch 視窗堆疊衝突\n3. 權限詢問延遲至首頁穩定後且僅執行一次，避免 CarPlay 畫面焦點遭隱藏彈窗鎖死"
+  "versionCode": 25,
+  "versionName": "2.7.3",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v2.7.3/LePie-v2.7.3.apk",
+  "changelog": "樂派 LePie v2.7.3 四層防變磚自動修復守護機制：\n1. 主執行緒死當看門狗：偵測 UI 連續無回應自動自救重啟\n2. 連續異常自動降級安全模式，連當 2 次自動關閉高風險功能並切回原廠桌面\n3. 首頁順暢運行 10 秒自動歸零異常計數\n4. 記憶卡／隨身碟硬體救援鑰匙：放入 lepie_reset.txt 插入即自動重置安全設定並切回原廠桌面"
 }
