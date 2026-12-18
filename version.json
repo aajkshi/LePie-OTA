@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "2.7.3",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v2.7.3/LePie-v2.7.3.apk",
-  "changelog": "樂派 LePie v2.7.3 四層防變磚自動修復守護機制：\n1. 主執行緒死當看門狗：偵測 UI 連續無回應自動自救重啟\n2. 連續異常自動降級安全模式，連當 2 次自動關閉高風險功能並切回原廠桌面\n3. 首頁順暢運行 10 秒自動歸零異常計數\n4. 記憶卡／隨身碟硬體救援鑰匙：放入 lepie_reset.txt 插入即自動重置安全設定並切回原廠桌面"
+  "versionCode": 26,
+  "versionName": "2.8.0",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v2.8.0/LePie-v2.8.0.apk",
+  "changelog": "樂派 LePie v2.8.0 細節體驗大升級：\n1. 新安裝／移除 App 自動即時刷新列表，免重開機秒出現\n2. GPS 車速表新增 5 秒無訊號自動歸零與 < 3 km/h 停車漂移濾波\n3. 點擊音樂卡片封面／歌名直接跳回播放中的音樂 App，並自動縮放封面至 256px 節省記憶體"
 }
