@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "2.6.1",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v2.6.1/LePie-v2.6.1.apk",
-  "changelog": "樂派 LePie v2.6.1：\n1. 升級獨立線上更新通道（LePie-OTA），原始碼倉庫全面轉為私人保護\n2. 完整包含 v2.6.0 全新品牌圖示、EQ 音量增益放大與 7 款鮮明區隔桌面樣式"
+  "versionCode": 21,
+  "versionName": "2.6.2",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v2.6.2/LePie-v2.6.2.apk",
+  "changelog": "樂派 LePie v2.6.2 同屏控制第二層自動點擊修復：\n1. 優先嘗試直開第二層 MirrorControlActivity\n2. 修復第一層設定副標題誤觸 QR 關鍵字導致提早結束任務的問題\n3. 新增主動輪詢與 dispatchGesture 真實座標手勢點擊「同屏控制」與自動上滑翻頁"
 }
