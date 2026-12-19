@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "4.2.3",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.2.3/LePie-v4.2.3.apk",
-  "changelog": "1. 第 11 款桌面由靜態「山嵐時光（阿里山）」全面改版為真正可互動的「互動中控」：點擊大字即時切換時鐘／GPS 車速與里程、首頁 7 點一鍵切換 7 款桌布、右側 2×2 互動快捷面板（3D 導航／音質 EQ／螢幕四段調暗／切換桌布）與底部五格自訂 App"
+  "versionCode": 46,
+  "versionName": "4.2.4",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.2.4/LePie-v4.2.4.apk",
+  "changelog": "1. 修復全部 12 款桌面與頂部狀態列背景不透明遮住桌布的問題，現在切換桌布可於所有桌面即時透出呈現\n2. 升級「設定 → 顯示 → 桌布、愛車銘牌與快捷列」桌布管理：支援新增多張相簿桌布、點右上角 × 移除任意桌布（含自訂與內建）、純色關閉桌布與一鍵恢復全部內建桌布"
 }
