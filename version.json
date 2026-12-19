@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "3.0.1",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v3.0.1/LePie-v3.0.1.apk",
-  "changelog": "樂派 LePie v3.0.1 防黑屏安全開機自啟架構：\n1. 徹底移除 Android 預設桌面搶佔（CATEGORY_HOME），100% 杜絕替換原廠桌面導致黑屏卡死\n2. 新增「開機自動進入樂派 LePie（防黑屏模式）」：保留原廠系統穩定運作，開機約 3.5 秒自動全螢幕啟動樂派 LePie\n3. 邊緣手勢底邊上滑改為直接返回樂派 LePie 主畫面，無須設成系統預設桌面也能完美操控"
+  "versionCode": 31,
+  "versionName": "3.1.0",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v3.1.0/LePie-v3.1.0.apk",
+  "changelog": "樂派 LePie v3.1.0 視覺清晰度與極簡快捷列升級：\n1. 全面修復自訂桌布在深色／淺色模式下桌面 App 與音質頁文字看不清楚的問題（高對比膠囊底＋不透明卡片＋霧面遮罩）\n2. 底部快捷列改為固定 6 格純大圖示設計（點「＋」直接加入、長按移除、不顯示文字、移除管理方塊）\n3. 移除「快捷應用」分頁，將「顯示最下方快捷 App 列」開關整合至「視覺樣式」"
 }
