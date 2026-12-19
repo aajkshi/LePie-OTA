@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "4.2.4",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.2.4/LePie-v4.2.4.apk",
-  "changelog": "1. 修復全部 12 款桌面與頂部狀態列背景不透明遮住桌布的問題，現在切換桌布可於所有桌面即時透出呈現\n2. 升級「設定 → 顯示 → 桌布、愛車銘牌與快捷列」桌布管理：支援新增多張相簿桌布、點右上角 × 移除任意桌布（含自訂與內建）、純色關閉桌布與一鍵恢復全部內建桌布"
+  "versionCode": 47,
+  "versionName": "4.2.5",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.2.5/LePie-v4.2.5.apk",
+  "changelog": "1. 全新「設定 → 疑難排解」分頁：內建 YouTube 一直轉圈、鍵盤打不出中文、SIM 卡無法上網（六項引導排查＋離線插卡教學 QR Code＋APN 直達）、畫面色彩異常（ApplePie I 幀設定）\n2. 新增「影音不同步」雙路徑指引（音畫同步模式 3 / 音畫同步選項 200 ms）與內建離線影音同步測試影片\n3. EQ 頁面更名為「EQ」、移除進階音訊診斷資訊，並將「音訊修復」整合至「設定 → 疑難排解」點擊進入，底列串接 NAVLYNX 官方常見問題"
 }
