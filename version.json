@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "2.9.0",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v2.9.0/LePie-v2.9.0.apk",
-  "changelog": "樂派 LePie v2.9.0 專屬儀式感與售後神助手：\n1. 新增「自訂愛車銘牌文字」（設定 → 視覺樣式），低調呈現於頂部狀態列\n2. 新增「系統健康自檢面板」（4 顆綠/紅燈號一眼確認無障礙、歌名讀取、GPS 與防死當守護，點紅燈直跳授權）\n3. 新增「一鍵切回原廠桌面」快速鍵，售後與日常切換零負擔"
+  "versionCode": 28,
+  "versionName": "2.9.1",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v2.9.1/LePie-v2.9.1.apk",
+  "changelog": "樂派 LePie v2.9.1 快捷列質感升級：\n1. 最下方快捷 App 列預設改為關閉（畫面更寬廣俐落），可於「設定 → 快捷應用」隨時開啟\n2. 開啟後改為一格一格獨立大方格設計（96dp × 84dp、34dp 大圖示），行車中更好點擊"
 }
