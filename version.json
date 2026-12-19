@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "4.1.0",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.1.0/LePie-v4.1.0.apk",
-  "changelog": "樂派 LePie v4.1.0 全面大改版：\n1. 原廠級 HMI 介面全面重構（深／淺色系＋6 種強調色，移除卡片雜訊與 AI 感）\n2. 完整 12 款桌面樣式（含環形選單、隨行分屏、雙環儀表、黑膠電台、山嵐時光、三窗同行，以及支援深淺色的「極簡八格」），設定頁直接左右滑動挑選\n3. 小部件選擇器支援左右滑動、純雙箭頭更換與重複自動對調；內建即時跟車台灣地圖，系統簽章下全面支援 VirtualDisplay 真內嵌＋觸控轉發\n4. 頂部狀態列新增一鍵螢幕亮度調整（滑桿＋夜間／標準／強光三段快切）\n5. 新增個人 Google 雲端硬碟一鍵備份／還原，以及系統簽章開機自動啟用無障礙"
+  "versionCode": 40,
+  "versionName": "4.1.1",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.1.1/LePie-v4.1.1.apk",
+  "changelog": "樂派 LePie v4.1.1 修復更新：\n1. 無障礙設定補齊 flagIncludeNotImportantViews 並放寬視窗套件掃描，解決客製設定頁與 AI 語音助手文字節點讀不到的問題\n2. 同屏控制改為「標準節點點擊＋250ms 後補真實座標點擊」雙管齊下進入第二層 QR Code\n3. 修復「開啟機上盒模式」無反應問題（改為多視窗掃描＋主動輪詢＋手勢捲動退回）"
 }
