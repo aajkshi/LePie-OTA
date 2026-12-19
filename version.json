@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "4.1.1",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.1.1/LePie-v4.1.1.apk",
-  "changelog": "樂派 LePie v4.1.1 修復更新：\n1. 無障礙設定補齊 flagIncludeNotImportantViews 並放寬視窗套件掃描，解決客製設定頁與 AI 語音助手文字節點讀不到的問題\n2. 同屏控制改為「標準節點點擊＋250ms 後補真實座標點擊」雙管齊下進入第二層 QR Code\n3. 修復「開啟機上盒模式」無反應問題（改為多視窗掃描＋主動輪詢＋手勢捲動退回）"
+  "versionCode": 41,
+  "versionName": "4.1.2",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.1.2/LePie-v4.1.2.apk",
+  "changelog": "1. 頂部亮度按鈕改為 CarPlay 專用四段純黑遮罩：點 1 下微暗護眼、點 2 下夜間深暗、點 3 下螢幕全黑息屏，輕觸螢幕任意處立即恢復原亮度\n2. 修復「設定 → 備份與更新」檢查更新與下載進度介面跑版問題，獨立全寬更新狀態與進度條區塊\n3. 全介面完成 16:9、9:16 直屏、21:9 與 22:9 超寬屏適配（含全部 12 款桌面、設定與音質頁）"
 }
