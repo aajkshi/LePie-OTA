@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "4.2.0",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.2.0/LePie-v4.2.0.apk",
-  "changelog": "1. 全新八層式 ApplePie 音效引擎：支援動態掛載至各音樂 App 真實 DEEP_BUFFER 音訊通道（解決 Spotify / YT Music / KKBOX 繞過 Session 0 問題）\n2. 校正 10 段 EQ 幾何均值上限頻帶（44–22000Hz）、新增自動前級餘量補償與柔和平滑低音、真正套用每組音場獨立 Limiter、Flat 真正旁路\n3. 新增 4 種開機音量策略（預設維持系統原有音量）、修正一鍵恢復媒體音訊並歸還焦點、完整自訂 EQ 備份還原（本機 3 組＋Google 雲端硬碟）與即時進階音訊診斷面板"
+  "versionCode": 43,
+  "versionName": "4.2.1",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.2.1/LePie-v4.2.1.apk",
+  "changelog": "1. 內建 7 款輕量低耗能預設桌布（1280×720 WebP + RGB_565 硬體快取，總計僅 216 KB），預設套用第 2 張「流金破曉」，可於「設定 → 顯示 → 外觀與快捷列」一鍵切換\n2. 系統特權模式開機自動授權「顯示歌名與專輯封面」（enabled_notification_listeners）\n3. 移除「開機媒體音量策略」多餘選單，預設直接維持上次使用音量"
 }
