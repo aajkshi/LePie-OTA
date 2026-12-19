@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "3.2.1",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v3.2.1/LePie-v3.2.1.apk",
-  "changelog": "樂派 LePie v3.2.1 開機自動續播與同屏時序修復：\n1. 修復「開機自動播放音樂」因熄火瞬間暫停與冷啟動時間不足導致沒播歌的問題（改為穩定等待 2.8 秒＋雙次 PLAY 確保開播）\n2. 徹底錯開「自動續播音樂」與「開機自動顯示同屏控制」的順序，讓音樂先起播、最後才彈出同屏控制並順利點進第二層 QR Code"
+  "versionCode": 35,
+  "versionName": "3.2.2",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v3.2.2/LePie-v3.2.2.apk",
+  "changelog": "樂派 LePie v3.2.2：\n1. 移除「開機自動進入樂派 LePie」開關與顯示於上層權限設定\n2. 強化同屏控制第二層自動進入（找到即直接模擬真實手指座標點擊，並新增第一層文字診斷回報）"
 }
