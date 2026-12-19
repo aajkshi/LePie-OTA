@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "4.2.1",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.2.1/LePie-v4.2.1.apk",
-  "changelog": "1. 內建 7 款輕量低耗能預設桌布（1280×720 WebP + RGB_565 硬體快取，總計僅 216 KB），預設套用第 2 張「流金破曉」，可於「設定 → 顯示 → 外觀與快捷列」一鍵切換\n2. 系統特權模式開機自動授權「顯示歌名與專輯封面」（enabled_notification_listeners）\n3. 移除「開機媒體音量策略」多餘選單，預設直接維持上次使用音量"
+  "versionCode": 44,
+  "versionName": "4.2.2",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.2.2/LePie-v4.2.2.apk",
+  "changelog": "1. 在「設定」頁右上角與「設定 → 行車與連線」主選單新增「ApplePie 系統設定」一鍵入口，隨時快速進入原廠硬體與系統設定"
 }
