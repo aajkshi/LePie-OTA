@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "2.9.1",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v2.9.1/LePie-v2.9.1.apk",
-  "changelog": "樂派 LePie v2.9.1 快捷列質感升級：\n1. 最下方快捷 App 列預設改為關閉（畫面更寬廣俐落），可於「設定 → 快捷應用」隨時開啟\n2. 開啟後改為一格一格獨立大方格設計（96dp × 84dp、34dp 大圖示），行車中更好點擊"
+  "versionCode": 29,
+  "versionName": "3.0.0",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v3.0.0/LePie-v3.0.0.apk",
+  "changelog": "樂派 LePie v3.0.0 旗艦精修大改版：\n1. 新增 5 段「介面與圖示大小」（獨立於字體大小，ICON 與元件自由縮放）\n2. 「純白極境」改版為全 8 格可自由更換 App 大圖示座艙；「智聯矩陣」4 格快捷 App 亦全部支援個別更換\n3. 移除「自由座艙」、內建色卡桌布列、小視窗自動顯示與頂部狀態列開關，介面更純粹\n4. 移除「應用」頁長按釘選干擾，並全面白話化移除工程師術語"
 }
