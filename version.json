@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "4.1.2",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.1.2/LePie-v4.1.2.apk",
-  "changelog": "1. 頂部亮度按鈕改為 CarPlay 專用四段純黑遮罩：點 1 下微暗護眼、點 2 下夜間深暗、點 3 下螢幕全黑息屏，輕觸螢幕任意處立即恢復原亮度\n2. 修復「設定 → 備份與更新」檢查更新與下載進度介面跑版問題，獨立全寬更新狀態與進度條區塊\n3. 全介面完成 16:9、9:16 直屏、21:9 與 22:9 超寬屏適配（含全部 12 款桌面、設定與音質頁）"
+  "versionCode": 42,
+  "versionName": "4.2.0",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.2.0/LePie-v4.2.0.apk",
+  "changelog": "1. 全新八層式 ApplePie 音效引擎：支援動態掛載至各音樂 App 真實 DEEP_BUFFER 音訊通道（解決 Spotify / YT Music / KKBOX 繞過 Session 0 問題）\n2. 校正 10 段 EQ 幾何均值上限頻帶（44–22000Hz）、新增自動前級餘量補償與柔和平滑低音、真正套用每組音場獨立 Limiter、Flat 真正旁路\n3. 新增 4 種開機音量策略（預設維持系統原有音量）、修正一鍵恢復媒體音訊並歸還焦點、完整自訂 EQ 備份還原（本機 3 組＋Google 雲端硬碟）與即時進階音訊診斷面板"
 }
