@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "4.3.0",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.3.0/LePie-v4.3.0.apk",
-  "changelog": "1. 新桌面的小格預設留空，7 種主視窗預選 Google 地圖 App 入口，保留已儲存的桌面配置。\n2. 新增桌面編輯鎖定、小部件自動恢復與效能管理。\n3. 集中管理定位、通知、歌名與封面、HDMI 無障礙服務權限，返回時自動檢查授權狀態。\n4. 改善切換播放器時的歌名與專輯封面更新，顯示內容依播放器提供的資訊而定。\n5. 10 段 EQ 可命名、儲存、載入及備份多組音場，載入時加入音量保護。\n6. 強化後續線上更新的安裝檔驗證。",
-  "sha256": "798e5708f35b4e84e4254841177f71c3a472029d16210dbb246719b8b70fabc5",
-  "sizeBytes": 44987680
+  "versionCode": 51,
+  "versionName": "4.4.0",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.4.0/LePie-v4.4.0.apk",
+  "changelog": "1. 樂派地圖整合 12 種桌面。新安裝的 7 種主視窗預設顯示地圖，原有配置、空白格、鎖定與自訂小部件照舊。\n2. 所有樣式都可從「設定 → 行車與連線 → 樂派地圖」開啟。支援 2D、3D 俯視、動漫、日夜、極簡顯示與自訂車輛圖示。\n3. 自由行車可依車速縮放，辨識目前道路與前方路口。提供自訂車速及道路參考速限提醒，定位中斷時暫停提示。\n4. 新增附近快搜、自訂導航 App 與停車位置記憶。自動記錄預設關閉，手動標記優先。\n5. 地圖需連網並允許精確定位。路口與速限依圖資及定位品質顯示，請依現場標誌行駛。圖資來自 OpenFreeMap、OpenMapTiles 與 © OpenStreetMap contributors。",
+  "sha256": "0251fce68bce85b9c3fec94b80d20544eb37d22414cd5e782169730f8c9ddac8",
+  "sizeBytes": 45241838
 }
