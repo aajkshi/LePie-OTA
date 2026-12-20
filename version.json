@@ -1,8 +1,8 @@
 {
-  "versionCode": 51,
-  "versionName": "4.4.0",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.4.0/LePie-v4.4.0.apk",
-  "changelog": "1. 樂派地圖整合 12 種桌面。新安裝的 7 種主視窗預設顯示地圖，原有配置、空白格、鎖定與自訂小部件照舊。\n2. 所有樣式都可從「設定 → 行車與連線 → 樂派地圖」開啟。支援 2D、3D 俯視、動漫、日夜、極簡顯示與自訂車輛圖示。\n3. 自由行車可依車速縮放，辨識目前道路與前方路口。提供自訂車速及道路參考速限提醒，定位中斷時暫停提示。\n4. 新增附近快搜、自訂導航 App 與停車位置記憶。自動記錄預設關閉，手動標記優先。\n5. 地圖需連網並允許精確定位。路口與速限依圖資及定位品質顯示，請依現場標誌行駛。圖資來自 OpenFreeMap、OpenMapTiles 與 © OpenStreetMap contributors。",
-  "sha256": "0251fce68bce85b9c3fec94b80d20544eb37d22414cd5e782169730f8c9ddac8",
-  "sizeBytes": 45241838
+  "versionCode": 52,
+  "versionName": "4.4.1",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.4.1/LePie-v4.4.1.apk",
+  "changelog": "1. 樂派地圖新增台灣離線行車底圖，可手動下載、匯入 ZIP、檢查更新或移除。預設維持線上模式，不會自動下載圖資。\n2. 離線底圖支援 2D、3D 俯視、動漫樣式與附近快搜。顯示目前位置需要定位，逐轉導航由所選的導航 App 提供。\n3. 圖資更新前會檢查檔案大小及完整性。保留原有桌面、小部件、音場與停車位置設定。",
+  "sha256": "812130329fdc5a9f25f8c7203c110527bf316834c8f1486098853e5da7bd1a1e",
+  "sizeBytes": 45262382
 }
