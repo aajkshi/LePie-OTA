@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
-  "versionName": "4.4.1",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.4.1/LePie-v4.4.1.apk",
-  "changelog": "1. 樂派地圖新增台灣離線行車底圖，可手動下載、匯入 ZIP、檢查更新或移除。預設維持線上模式，不會自動下載圖資。\n2. 離線底圖支援 2D、3D 俯視、動漫樣式與附近快搜。顯示目前位置需要定位，逐轉導航由所選的導航 App 提供。\n3. 圖資更新前會檢查檔案大小及完整性。保留原有桌面、小部件、音場與停車位置設定。",
-  "sha256": "812130329fdc5a9f25f8c7203c110527bf316834c8f1486098853e5da7bd1a1e",
+  "versionCode": 54,
+  "versionName": "4.4.2",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.4.2/PieUI-v4.4.2.apk",
+  "changelog": "1. 樂派 UI 更名為 PieUI，沿用原有桌面、小部件和音場設定。\n2. 樂派地圖分開接收 GPS 與網路定位，支援的車機也會使用 Android 融合定位。單一來源啟動失敗時，其他來源仍可運作。\n3. 地圖會分別顯示位置權限、系統定位與訊號狀態。開啟權限後會自動重試，也可點地圖提示重新定位。",
+  "sha256": "8b38154aac1d965bc01b4d5b433682c1b1f82ede6328d4f5d5ca00deb7365eec",
   "sizeBytes": 45262382
 }
