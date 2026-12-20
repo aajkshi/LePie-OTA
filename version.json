@@ -1,6 +1,8 @@
 {
-  "versionCode": 47,
-  "versionName": "4.2.5",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.2.5/LePie-v4.2.5.apk",
-  "changelog": "1. 全新「設定 → 疑難排解」分頁：內建 YouTube 一直轉圈、鍵盤打不出中文、SIM 卡無法上網（六項引導排查＋離線插卡教學 QR Code＋APN 直達）、畫面色彩異常（ApplePie I 幀設定）\n2. 新增「影音不同步」雙路徑指引（音畫同步模式 3 / 音畫同步選項 200 ms）與內建離線影音同步測試影片\n3. EQ 頁面更名為「EQ」、移除進階音訊診斷資訊，並將「音訊修復」整合至「設定 → 疑難排解」點擊進入，底列串接 NAVLYNX 官方常見問題"
+  "versionCode": 50,
+  "versionName": "4.3.0",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.3.0/LePie-v4.3.0.apk",
+  "changelog": "1. 新桌面的小格預設留空，7 種主視窗預選 Google 地圖 App 入口，保留已儲存的桌面配置。\n2. 新增桌面編輯鎖定、小部件自動恢復與效能管理。\n3. 集中管理定位、通知、歌名與封面、HDMI 無障礙服務權限，返回時自動檢查授權狀態。\n4. 改善切換播放器時的歌名與專輯封面更新，顯示內容依播放器提供的資訊而定。\n5. 10 段 EQ 可命名、儲存、載入及備份多組音場，載入時加入音量保護。\n6. 強化後續線上更新的安裝檔驗證。",
+  "sha256": "798e5708f35b4e84e4254841177f71c3a472029d16210dbb246719b8b70fabc5",
+  "sizeBytes": 44987680
 }
