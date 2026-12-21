@@ -1,8 +1,8 @@
 {
-  "versionCode": 64,
-  "versionName": "4.5.3",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.5.3/PieUI-v4.5.3.apk",
-  "changelog": "1. 恢復 App 即時小窗。開啟「小部件自動恢復」後，放入 App 或回到桌面就會自動顯示，不必先點開。\n2. 回首頁優先接回原畫面。離開超過 45 秒而被回收的小窗會自動重新載入，調整尺寸不重開 App。\n3. 手動關閉、載入失敗或系統不允許嵌入時，暫停該 App 自動重試，避免反覆跳全螢幕。保留手動重試和全螢幕操作。",
-  "sha256": "1c487426e50056a40afc4c6b4cbbf09e1d95978d5f568f2ecab373c62936038a",
-  "sizeBytes": 179938316
+  "versionCode": 65,
+  "versionName": "4.6.0",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.6.0/PieUI-v4.6.0.apk",
+  "changelog": "1. 底部快捷列改為固定方格，依螢幕寬度排列，最多儲存 12 個 App。左右滑動翻頁，長按可移動、更換或移除。\n2. 音樂、時間與儀表板固定在原位。「雙屏駕馭」兩格仍可自由更換。\n3. 第 12 款桌面改為「單一 App 全畫面」。可展開側邊工具切換 App 或回到設定。保留原先儲存的桌面資料。\n4. 依處理器調整頻譜動畫和小窗載入時間，減少背景定位頻率，保留即時小窗。\n5. 支援 PieRemote 原廠預裝版。未安裝或元件不完整時沿用原廠同屏。新版自動熱點需另外更新 PieRemote。",
+  "sha256": "5064c6a54eb518a2f843fa04d9ef9cea4b4ba503810eeca8fe94abe25c130458",
+  "sizeBytes": 179975180
 }
