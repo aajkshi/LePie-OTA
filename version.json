@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "4.4.3",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.4.3/PieUI-v4.4.3.apk",
-  "changelog": "1. PieUI 換上金黃色公路 P 圖示。PiMap 放大地圖、路名和車速框，新增漫畫風、四種車輛圖示和六種配色。日夜顯示可跟隨 Android 系統。\n2. 支援雙指縮放。單指連點兩下放大，第二下按住往下滑放大、往上滑縮小。手動比例會保留，車速改變時不再自動縮放。\n3. 移除地圖內的麥克風、語音助理與更換小部件入口。桌面仍可編輯小部件。\n4. 新增「設定 → 行車與連線 → GPS 來源與診斷」，改善網路定位干擾車速的問題。原車或盒子 GPS 由 ApplePie 系統設定，支援情況依車款與韌體而定。",
-  "sha256": "542c2d118e5ec305fc411f9d551f231656400200c2d9656b5b61c3b9058eedb2",
-  "sizeBytes": 45205150
+  "versionCode": 57,
+  "versionName": "4.4.5",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.4.5/PieUI-v4.4.5.apk",
+  "changelog": "1. 12 款桌面可預覽目前的桌布與格位，選好樣式會自動回首頁。\n2. 首頁側滑的 App 圖示放大，可依直式、橫式與超寬螢幕調整。預設兩排，只有偏小、極小會依空間增加到三排、四排。\n3. 移除桌面編輯鎖定，小部件效能管理固定開啟。保留既有小部件配置，移除新增 Android 小部件入口與 App 名稱後的「全螢幕」字樣，隱藏 DeBugMode。\n4. 大格新增「試開小窗」。一般版僅供顯示測試，支援情況依車機與 App 而定。\n5. PiMap 的文字與介面大小各有五段，可分開儲存，調整時不影響地圖縮放。\n6. 改善 HDMI 連接時的機上盒模式與同屏啟動流程，減少 AI 懸浮窗干擾，新增系統授權檢查。",
+  "sha256": "2aee38b7e3edea7146d7f1e80b8963535191848b14658f34aeb43a57b87c2ee4",
+  "sizeBytes": 45274782
 }
