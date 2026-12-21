@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "packageName": "tw.carlauncher.piemaps",
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "sizeBytes": 145354334,
+  "sha256": "e622d639256456631de5f1053a5990c0042c85d25f1da83570b87f53f7e38819",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/piemaps-v1.1.1/PieMaps-v1.1.1.apk",
+  "changelog": "新增 PieMaps 獨立線上更新，從右上角地圖選單點「檢查線上更新」。1.1.0 及更早版本請先下載本版覆蓋安裝。\n保留自主導航、轉彎指示、回家與公司、收藏、地址與地標搜尋、背景導航、語音提示與播報時降低音樂音量。修正定位資料中斷造成搜尋內容消失。\n可從 Google Maps 分享目的地。桌面同步與 PieShare 捷徑需要相容版本。"
+}
