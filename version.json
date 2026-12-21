@@ -1,8 +1,8 @@
 {
-  "versionCode": 63,
-  "versionName": "4.5.2",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.5.2/PieUI-v4.5.2.apk",
-  "changelog": "1. 修正外部 App 在按首頁、切換頁面或調整小窗大小時反覆跳到全螢幕的問題。\n2. 首次使用請點「開啟小窗」。開啟小部件自動恢復後，離開桌面最多保留 45 秒，回來只接回仍在運作的小窗。\n3. 小窗失敗或逾時後可手動重試。保留手動全螢幕、桌面配置、內建導航及音效設定。",
-  "sha256": "ae0b85e741d8d297d7334fb59cdf215c5cfa8ab892c24be002d5edb1b176617a",
-  "sizeBytes": 179946508
+  "versionCode": 64,
+  "versionName": "4.5.3",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.5.3/PieUI-v4.5.3.apk",
+  "changelog": "1. 恢復 App 即時小窗。開啟「小部件自動恢復」後，放入 App 或回到桌面就會自動顯示，不必先點開。\n2. 回首頁優先接回原畫面。離開超過 45 秒而被回收的小窗會自動重新載入，調整尺寸不重開 App。\n3. 手動關閉、載入失敗或系統不允許嵌入時，暫停該 App 自動重試，避免反覆跳全螢幕。保留手動重試和全螢幕操作。",
+  "sha256": "1c487426e50056a40afc4c6b4cbbf09e1d95978d5f568f2ecab373c62936038a",
+  "sizeBytes": 179938316
 }
