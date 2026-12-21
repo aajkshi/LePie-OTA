@@ -1,8 +1,8 @@
 {
-  "versionCode": 67,
-  "versionName": "4.6.2",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.6.2/PieUI-v4.6.2.apk",
-  "changelog": "1. 移除首頁與底部快捷列分頁圓點，保留左右滑動及單一 App 樣式的左側選單。\n2. 即時 App 小窗僅在小窗中啟動。無法嵌入時顯示原因，不自動改為全螢幕。離開桌面暫停畫面輸出。\n3. 首頁向右滑或長按首頁可查看車機狀態。每 15 秒更新，離頁停止。支援行動網路、GPS 衛星、HDMI 和 PieUI 更新暫存清理。\n4. 分批載入開機工作，減少重複初始化 EQ，回收閒置的圖片與小窗資源。保留既有桌面配置。",
-  "sha256": "77f9c77a53ee95b2e99e28aacd74e443cd8bca2cd04e40dae26fb4ac4c314174",
-  "sizeBytes": 180151366
+  "versionCode": 68,
+  "versionName": "4.6.3",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.6.3/PieUI-v4.6.3.apk",
+  "sha256": "2f0176a9094dceb87e2982cdac03ec5cb785c724468cb71bcccdf817169bc4af",
+  "sizeBytes": 180561157,
+  "changelog": "1. 修正點選「重新載入小窗」時，App 可能跳成全螢幕的問題。現在只重新連接原本的畫面，不會再啟動一次 App。\n2. 雙窗可分別重新載入。等待畫面恢復時暫停觸控，避免誤點。\n3. 無法固定在小窗的 App 會在原位顯示提示，可重新選擇其他 App。\n4. 保留既有桌面配置與設定。此版限工程機測試，請停車後再更新。"
 }
