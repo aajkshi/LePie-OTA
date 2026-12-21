@@ -1,8 +1,8 @@
 {
-  "versionCode": 68,
-  "versionName": "4.6.3",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.6.3/PieUI-v4.6.3.apk",
-  "sha256": "2f0176a9094dceb87e2982cdac03ec5cb785c724468cb71bcccdf817169bc4af",
-  "sizeBytes": 180561157,
-  "changelog": "1. 修正點選「重新載入小窗」時，App 可能跳成全螢幕的問題。現在只重新連接原本的畫面，不會再啟動一次 App。\n2. 雙窗可分別重新載入。等待畫面恢復時暫停觸控，避免誤點。\n3. 無法固定在小窗的 App 會在原位顯示提示，可重新選擇其他 App。\n4. 保留既有桌面配置與設定。此版限工程機測試，請停車後再更新。"
+  "versionCode": 70,
+  "versionName": "4.7.0",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.0/PieUI-v4.7.0.apk",
+  "sha256": "cc1b011844930c1358a53c8457c4fcd8ef5301dc3b7ee8781e4072f427acffa1",
+  "sizeBytes": 187143238,
+  "changelog": "1. 長按桌面 App 可拖曳排序、跨頁移動。拖到另一個圖示上停留半秒，就能建立資料夾。\n2. 點底部快捷列的「＋」新增記憶分割，選擇左右 App 和 3：7、4：6、5：5、6：4 或 7：3。實際比例依車機支援而定。\n3. 移除其中一個 App 後仍保留分割組合，可重新安裝或更換。桌面配置和組合可一起備份。\n4. 改善 Google 地圖與 PieMaps 小窗相容性。內建地圖更名為 PieMaps Lite，可接收 PieMaps 1.1.2 的轉彎提示。\n5. 限工程機測試。請停車後先備份設定，再進行更新。"
 }
