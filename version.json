@@ -1,8 +1,8 @@
 {
-  "versionCode": 59,
-  "versionName": "4.5.0",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.5.0/PieUI-v4.5.0.apk",
-  "changelog": "1. PiMap 台灣自主導航。可在桌面大格子長按選點、搜尋門牌或附近地標，直接開始導航。支援桌面與全螢幕接續。\n2. 新增轉彎指示、中文語音、剩餘距離、預計抵達時間和偏航重算。支援盡量避開收費路段與高速公路。時間未含即時路況。\n3. 修正 3D 俯視近遠比例、車頭方向和長按選點。保留既有桌面配置、離線底圖、外部導航 App 與音效設定。\n4. 首次使用導航需約 260 MB 額外空間。台灣路網和門牌隨附，完整離線底圖另行下載。語音需已安裝中文離線語音。導航在 PiMap 顯示時運作，駕駛請依現場標誌。",
-  "sha256": "1f40c66b14406d238fc5fd524631b3d8ff2e180363bdfa15655f8892e57de27a",
-  "sizeBytes": 179934220
+  "versionCode": 63,
+  "versionName": "4.5.2",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.5.2/PieUI-v4.5.2.apk",
+  "changelog": "1. 修正外部 App 在按首頁、切換頁面或調整小窗大小時反覆跳到全螢幕的問題。\n2. 首次使用請點「開啟小窗」。開啟小部件自動恢復後，離開桌面最多保留 45 秒，回來只接回仍在運作的小窗。\n3. 小窗失敗或逾時後可手動重試。保留手動全螢幕、桌面配置、內建導航及音效設定。",
+  "sha256": "ae0b85e741d8d297d7334fb59cdf215c5cfa8ab892c24be002d5edb1b176617a",
+  "sizeBytes": 179946508
 }
