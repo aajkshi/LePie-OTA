@@ -1,8 +1,8 @@
 {
-  "versionCode": 57,
-  "versionName": "4.4.5",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.4.5/PieUI-v4.4.5.apk",
-  "changelog": "1. 12 款桌面可預覽目前的桌布與格位，選好樣式會自動回首頁。\n2. 首頁側滑的 App 圖示放大，可依直式、橫式與超寬螢幕調整。預設兩排，只有偏小、極小會依空間增加到三排、四排。\n3. 移除桌面編輯鎖定，小部件效能管理固定開啟。保留既有小部件配置，移除新增 Android 小部件入口與 App 名稱後的「全螢幕」字樣，隱藏 DeBugMode。\n4. 大格新增「試開小窗」。一般版僅供顯示測試，支援情況依車機與 App 而定。\n5. PiMap 的文字與介面大小各有五段，可分開儲存，調整時不影響地圖縮放。\n6. 改善 HDMI 連接時的機上盒模式與同屏啟動流程，減少 AI 懸浮窗干擾，新增系統授權檢查。",
-  "sha256": "2aee38b7e3edea7146d7f1e80b8963535191848b14658f34aeb43a57b87c2ee4",
-  "sizeBytes": 45274782
+  "versionCode": 58,
+  "versionName": "4.4.6",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.4.6/PieUI-v4.4.6.apk",
+  "changelog": "1. PiMap 放大後可查看門牌、巷弄與商家。路名優先顯示，標示太密時自動避讓。可在圖層設定關閉「顯示門牌號碼」。\n2. 長按地圖可查看選點座標、20 公尺內的附近門牌及周邊地標。門牌查詢在本機進行，資料依地區而異。\n3. 點「導航到選點」可把指定座標交給預設導航 App，也能另選附近商家。路線與轉彎提示由外部導航 App 提供。\n4. 內含台灣門牌索引，搭配原有台灣離線底圖也能使用。保留原桌面配置、PiMap 顯示大小及導航 App 偏好。",
+  "sha256": "cc3397bc87eb57aabf6e93a8761e2fce4659410ee86e0e9b4bf5a5c76241cd7f",
+  "sizeBytes": 72989001
 }
