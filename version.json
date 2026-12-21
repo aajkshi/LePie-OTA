@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
-  "versionName": "4.4.2",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.4.2/PieUI-v4.4.2.apk",
-  "changelog": "1. 樂派 UI 更名為 PieUI，沿用原有桌面、小部件和音場設定。\n2. 樂派地圖分開接收 GPS 與網路定位，支援的車機也會使用 Android 融合定位。單一來源啟動失敗時，其他來源仍可運作。\n3. 地圖會分別顯示位置權限、系統定位與訊號狀態。開啟權限後會自動重試，也可點地圖提示重新定位。",
-  "sha256": "8b38154aac1d965bc01b4d5b433682c1b1f82ede6328d4f5d5ca00deb7365eec",
-  "sizeBytes": 45262382
+  "versionCode": 55,
+  "versionName": "4.4.3",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.4.3/PieUI-v4.4.3.apk",
+  "changelog": "1. PieUI 換上金黃色公路 P 圖示。PiMap 放大地圖、路名和車速框，新增漫畫風、四種車輛圖示和六種配色。日夜顯示可跟隨 Android 系統。\n2. 支援雙指縮放。單指連點兩下放大，第二下按住往下滑放大、往上滑縮小。手動比例會保留，車速改變時不再自動縮放。\n3. 移除地圖內的麥克風、語音助理與更換小部件入口。桌面仍可編輯小部件。\n4. 新增「設定 → 行車與連線 → GPS 來源與診斷」，改善網路定位干擾車速的問題。原車或盒子 GPS 由 ApplePie 系統設定，支援情況依車款與韌體而定。",
+  "sha256": "542c2d118e5ec305fc411f9d551f231656400200c2d9656b5b61c3b9058eedb2",
+  "sizeBytes": 45205150
 }
