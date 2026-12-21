@@ -1,8 +1,8 @@
 {
-  "versionCode": 65,
-  "versionName": "4.6.0",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.6.0/PieUI-v4.6.0.apk",
-  "changelog": "1. 底部快捷列改為固定方格，依螢幕寬度排列，最多儲存 12 個 App。左右滑動翻頁，長按可移動、更換或移除。\n2. 音樂、時間與儀表板固定在原位。「雙屏駕馭」兩格仍可自由更換。\n3. 第 12 款桌面改為「單一 App 全畫面」。可展開側邊工具切換 App 或回到設定。保留原先儲存的桌面資料。\n4. 依處理器調整頻譜動畫和小窗載入時間，減少背景定位頻率，保留即時小窗。\n5. 支援 PieRemote 原廠預裝版。未安裝或元件不完整時沿用原廠同屏。新版自動熱點需另外更新 PieRemote。",
-  "sha256": "5064c6a54eb518a2f843fa04d9ef9cea4b4ba503810eeca8fe94abe25c130458",
-  "sizeBytes": 179975180
+  "versionCode": 66,
+  "versionName": "4.6.1",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.6.1/PieUI-v4.6.1.apk",
+  "changelog": "1. 在桌面小窗選 App 後立即嘗試載入。關閉自動恢復或上次載入失敗，仍可重新選取並啟動一次。\n2. 恢復系統預裝版的小窗顯示方式。若車機或 App 不允許嵌入，顯示原因，不自動跳轉全螢幕。\n3.「單一 App 全畫面」保留左側選單，App 填滿右側，隱藏上下欄與首頁分頁點。\n4. 保留雙屏駕馭的左右獨立小窗和既有桌面設定。",
+  "sha256": "5047945df442ec400f7b07f6b3b9f0fdf16bf6a3db5f4991cf95ddff32c38a48",
+  "sizeBytes": 179971084
 }
