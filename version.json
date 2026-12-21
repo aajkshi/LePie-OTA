@@ -1,8 +1,8 @@
 {
-  "versionCode": 58,
-  "versionName": "4.4.6",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.4.6/PieUI-v4.4.6.apk",
-  "changelog": "1. PiMap 放大後可查看門牌、巷弄與商家。路名優先顯示，標示太密時自動避讓。可在圖層設定關閉「顯示門牌號碼」。\n2. 長按地圖可查看選點座標、20 公尺內的附近門牌及周邊地標。門牌查詢在本機進行，資料依地區而異。\n3. 點「導航到選點」可把指定座標交給預設導航 App，也能另選附近商家。路線與轉彎提示由外部導航 App 提供。\n4. 內含台灣門牌索引，搭配原有台灣離線底圖也能使用。保留原桌面配置、PiMap 顯示大小及導航 App 偏好。",
-  "sha256": "cc3397bc87eb57aabf6e93a8761e2fce4659410ee86e0e9b4bf5a5c76241cd7f",
-  "sizeBytes": 72989001
+  "versionCode": 59,
+  "versionName": "4.5.0",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.5.0/PieUI-v4.5.0.apk",
+  "changelog": "1. PiMap 台灣自主導航。可在桌面大格子長按選點、搜尋門牌或附近地標，直接開始導航。支援桌面與全螢幕接續。\n2. 新增轉彎指示、中文語音、剩餘距離、預計抵達時間和偏航重算。支援盡量避開收費路段與高速公路。時間未含即時路況。\n3. 修正 3D 俯視近遠比例、車頭方向和長按選點。保留既有桌面配置、離線底圖、外部導航 App 與音效設定。\n4. 首次使用導航需約 260 MB 額外空間。台灣路網和門牌隨附，完整離線底圖另行下載。語音需已安裝中文離線語音。導航在 PiMap 顯示時運作，駕駛請依現場標誌。",
+  "sha256": "1f40c66b14406d238fc5fd524631b3d8ff2e180363bdfa15655f8892e57de27a",
+  "sizeBytes": 179934220
 }
