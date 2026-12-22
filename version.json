@@ -1,8 +1,8 @@
 {
-  "versionCode": 72,
-  "versionName": "4.7.2",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.2/PieUI-v4.7.2.apk",
-  "sha256": "72b3b2a3ccef6391529c6bd3bfb11f2f9de547eb20c57b54f1846e1ad1f45b51",
-  "sizeBytes": 180888845,
-  "changelog": "1. 調整「車機狀態」的卡片和底部留白，放大字級時也能看清行動網路、GPS、HDMI 和清除暫存。\n2. 放大 CPU 使用率和可用容量，記憶體與儲存空間的可用比例改靠右顯示。讀不到 CPU 溫度時，輕點卡片可查看說明。\n3. 改善桌面 App 拖曳、跨頁移動和資料夾操作。把 App 拖到另一個圖示中央即可建立資料夾，拖到旁邊則可調整順序。長按資料夾可選擇解散。\n4. 限工程機測試。請停車後先備份桌面設定，再進行更新。"
+  "versionCode": 73,
+  "versionName": "4.7.3",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.3/PieUI-v4.7.3.apk",
+  "sha256": "9956fab135a03a27404386452c932cf1847f5ec52a89c7c6a0d5f261d79d5b86",
+  "sizeBytes": 180954381,
+  "changelog": "1. 首頁 App 頁新增「記憶分割」圖示。點開就能選左右 App 和比例，左側選單維持原樣。\n2. 支援 3:7、4:6、5:5、6:4、7:3 五種比例預覽，可一鍵互換左右 App。按「開始分割」即可使用，免命名、免儲存。\n3. 常用組合可加到桌面或快捷列，下次點一下就能啟動。\n4. 限工程機測試。實際分割比例依車機韌體及 App 支援情形而定。請停車後先備份桌面設定，再進行更新。"
 }
