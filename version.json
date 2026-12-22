@@ -1,8 +1,8 @@
 {
-  "versionCode": 70,
-  "versionName": "4.7.0",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.0/PieUI-v4.7.0.apk",
-  "sha256": "cc1b011844930c1358a53c8457c4fcd8ef5301dc3b7ee8781e4072f427acffa1",
-  "sizeBytes": 187143238,
-  "changelog": "1. 長按桌面 App 可拖曳排序、跨頁移動。拖到另一個圖示上停留半秒，就能建立資料夾。\n2. 點底部快捷列的「＋」新增記憶分割，選擇左右 App 和 3：7、4：6、5：5、6：4 或 7：3。實際比例依車機支援而定。\n3. 移除其中一個 App 後仍保留分割組合，可重新安裝或更換。桌面配置和組合可一起備份。\n4. 改善 Google 地圖與 PieMaps 小窗相容性。內建地圖更名為 PieMaps Lite，可接收 PieMaps 1.1.2 的轉彎提示。\n5. 限工程機測試。請停車後先備份設定，再進行更新。"
+  "versionCode": 72,
+  "versionName": "4.7.2",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.2/PieUI-v4.7.2.apk",
+  "sha256": "72b3b2a3ccef6391529c6bd3bfb11f2f9de547eb20c57b54f1846e1ad1f45b51",
+  "sizeBytes": 180888845,
+  "changelog": "1. 調整「車機狀態」的卡片和底部留白，放大字級時也能看清行動網路、GPS、HDMI 和清除暫存。\n2. 放大 CPU 使用率和可用容量，記憶體與儲存空間的可用比例改靠右顯示。讀不到 CPU 溫度時，輕點卡片可查看說明。\n3. 改善桌面 App 拖曳、跨頁移動和資料夾操作。把 App 拖到另一個圖示中央即可建立資料夾，拖到旁邊則可調整順序。長按資料夾可選擇解散。\n4. 限工程機測試。請停車後先備份桌面設定，再進行更新。"
 }
