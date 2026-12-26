@@ -1,8 +1,8 @@
 {
-  "versionCode": 76,
-  "versionName": "4.7.6",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.6/PieUI-v4.7.6.apk",
-  "sha256": "bedcef8091c2414703c09ad40ee2106f29aa5016ac134aca2f15f9f39d6a61ad",
-  "sizeBytes": 45987799,
-  "changelog": "1. 內建地圖改名為「PieMaps」，保留道路線條、地標、車速與停車位置，移除路名與門牌。更新檔縮小到約 46 MB。\n2. 搜尋地址與規劃路線請使用另裝的「PieMaps 完整版」。原有離線底圖會保留，正在進行的舊版內建導航不會接續。\n3. 重新載入小窗時保留原畫面，加入小窗診斷與中斷恢復。可從「設定 → 顯示 → 小窗診斷」查看支援狀態。\n4. 改善 APM1588 的記憶分割與返回原車。指定比例需要原廠桌面在背景執行，實際支援依韌體而定。\n5. 限工程機測試。請停車後先備份桌面設定，結束導航再更新。"
+  "versionCode": 77,
+  "versionName": "4.7.7",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.7/PieUI-v4.7.7.apk",
+  "sha256": "f79725047d13f5930ee38b4c1ad9572391afb41704aa497a6d202c5e7ad4c610",
+  "sizeBytes": 46069719,
+  "changelog": "1. 內建 PieMaps 的地圖設定與附近快搜，第一列可直接下載 PieMaps 完整版。也可從「設定 → 行車與連線 → PieMaps 完整版」安裝或更新。\n2. 下載前顯示版本與大小。下載後檢查檔案與簽章，再由 Android 確認安裝。取消安裝後可使用保留的檔案繼續。\n3. 已安裝完整版可直接開啟。小窗需要 PieMaps 1.1.2 以上，安裝完成不會自動跳到全螢幕。\n4. 限工程機測試。請停妥車輛、備份設定並結束導航後再更新。"
 }
