@@ -1,8 +1,8 @@
 {
-  "versionCode": 73,
-  "versionName": "4.7.3",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.3/PieUI-v4.7.3.apk",
-  "sha256": "9956fab135a03a27404386452c932cf1847f5ec52a89c7c6a0d5f261d79d5b86",
-  "sizeBytes": 180954381,
-  "changelog": "1. 首頁 App 頁新增「記憶分割」圖示。點開就能選左右 App 和比例，左側選單維持原樣。\n2. 支援 3:7、4:6、5:5、6:4、7:3 五種比例預覽，可一鍵互換左右 App。按「開始分割」即可使用，免命名、免儲存。\n3. 常用組合可加到桌面或快捷列，下次點一下就能啟動。\n4. 限工程機測試。實際分割比例依車機韌體及 App 支援情形而定。請停車後先備份桌面設定，再進行更新。"
+  "versionCode": 76,
+  "versionName": "4.7.6",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.6/PieUI-v4.7.6.apk",
+  "sha256": "bedcef8091c2414703c09ad40ee2106f29aa5016ac134aca2f15f9f39d6a61ad",
+  "sizeBytes": 45987799,
+  "changelog": "1. 內建地圖改名為「PieMaps」，保留道路線條、地標、車速與停車位置，移除路名與門牌。更新檔縮小到約 46 MB。\n2. 搜尋地址與規劃路線請使用另裝的「PieMaps 完整版」。原有離線底圖會保留，正在進行的舊版內建導航不會接續。\n3. 重新載入小窗時保留原畫面，加入小窗診斷與中斷恢復。可從「設定 → 顯示 → 小窗診斷」查看支援狀態。\n4. 改善 APM1588 的記憶分割與返回原車。指定比例需要原廠桌面在背景執行，實際支援依韌體而定。\n5. 限工程機測試。請停車後先備份桌面設定，結束導航再更新。"
 }
