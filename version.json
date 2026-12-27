@@ -1,8 +1,8 @@
 {
-  "versionCode": 77,
-  "versionName": "4.7.7",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.7/PieUI-v4.7.7.apk",
-  "sha256": "f79725047d13f5930ee38b4c1ad9572391afb41704aa497a6d202c5e7ad4c610",
-  "sizeBytes": 46069719,
-  "changelog": "1. 內建 PieMaps 的地圖設定與附近快搜，第一列可直接下載 PieMaps 完整版。也可從「設定 → 行車與連線 → PieMaps 完整版」安裝或更新。\n2. 下載前顯示版本與大小。下載後檢查檔案與簽章，再由 Android 確認安裝。取消安裝後可使用保留的檔案繼續。\n3. 已安裝完整版可直接開啟。小窗需要 PieMaps 1.1.2 以上，安裝完成不會自動跳到全螢幕。\n4. 限工程機測試。請停妥車輛、備份設定並結束導航後再更新。"
+  "versionCode": 78,
+  "versionName": "4.7.8",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.8/PieUI-v4.7.8.apk",
+  "sha256": "5ea896e74a71054f2db446c5c4da6c72f12de240a011264550d865826681f7e1",
+  "sizeBytes": 46102477,
+  "changelog": "1. Google 地圖小窗會先檢查車機允許的開啟方式。重新整理時保留原本的視窗，減少地圖跳到全螢幕的情況。\n2. 改善雙指縮放後接著單指拖曳的操作。切換到其他畫面時會停止傳送觸控。\n3. 可到「設定 → 行車與連線 → 小窗診斷 → 試開 Google 地圖」檢查這台車機是否支援。\n4. 限工程機測試。請停妥車輛、備份設定並結束導航後再更新。"
 }
