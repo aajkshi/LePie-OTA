@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "tw.carlauncher.applepie",
-  "versionCode": 86,
-  "versionName": "4.7.16",
-  "sha256": "609ac7073bd6797ba096b48d3fc81100f1a54a250731f823a856e0bda4ec5788",
-  "sizeBytes": 48212466,
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.16/PieUI-v4.7.16.apk",
-  "changelog": "1. 診斷工具改成獨立全頁。從系統設定或安裝畫面返回時可繼續操作，離開前會先確認。\n2. 一般安裝和相容的系統預裝版共用更新。可查看安裝方式、小窗及觸控授權。無法固定 App 時，請改選其他 App 或使用內建 PieMaps。\n3. 切換桌面樣式時回收舊小窗，減少重複計時、狀態查詢與背景畫面更新。保留播放及里程紀錄。\n4. 沿用 Android 公開測試簽章，限相容工程車機。請停車、結束導航並備份後再更新。"
+  "versionCode": 87,
+  "versionName": "4.7.17",
+  "sha256": "405c724cc7d79389c8f865e02087b7d4ca90109eb73783f5b15c14abfb698669",
+  "sizeBytes": 48257522,
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.17/PieUI-v4.7.17.apk",
+  "changelog": "1. 日常音場更名為「原聲模式」和「ApplePie 精調」，保留原有調音與設定。\n2. 進階調音的軟體輸出音量可調至 +10 dB。超過 +3 dB 可能破音，請先調低車機音量。無法確認限幅保護時不放大。\n3. Debug 問題回報可核對 EQ 設定，分辨小窗啟動和觸控失敗原因。測試 App 名稱與版本預設不附上，預覽後同意才上傳。\n4. 沿用 Android 公開測試簽章，限相容工程車機。請停車、結束導航並備份後再更新。"
 }
