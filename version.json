@@ -1,8 +1,8 @@
 {
-  "versionCode": 78,
-  "versionName": "4.7.8",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.8/PieUI-v4.7.8.apk",
-  "sha256": "5ea896e74a71054f2db446c5c4da6c72f12de240a011264550d865826681f7e1",
-  "sizeBytes": 46102477,
-  "changelog": "1. Google 地圖小窗會先檢查車機允許的開啟方式。重新整理時保留原本的視窗，減少地圖跳到全螢幕的情況。\n2. 改善雙指縮放後接著單指拖曳的操作。切換到其他畫面時會停止傳送觸控。\n3. 可到「設定 → 行車與連線 → 小窗診斷 → 試開 Google 地圖」檢查這台車機是否支援。\n4. 限工程機測試。請停妥車輛、備份設定並結束導航後再更新。"
+  "versionCode": 80,
+  "versionName": "4.7.10",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.10/PieUI-v4.7.10.apk",
+  "sha256": "22ed5afc9b06391f7fe29fdee766592a7abd186b42055d76d054e3c7fe96f807",
+  "sizeBytes": 46192599,
+  "changelog": "1. 修正部分預裝 PieUI 的車機在開啟 Google 地圖小窗前就顯示不支援的問題。重新載入時會保留原小窗。\n2. 若 Google 地圖已在背景執行，符合條件時可點「移到小窗」接續使用。其他螢幕正在使用地圖時，會先提示。\n3. 新增原車 GPS 優先模式。可到「設定 → 行車與連線 → GPS 來源與診斷」開啟「原車優先」。原車訊號中斷時，PieUI 可改用有效的系統定位。\n4. 限工程機測試。請停妥車輛、備份設定並結束導航後再更新。"
 }
