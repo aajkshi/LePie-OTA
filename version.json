@@ -1,8 +1,8 @@
 {
-  "versionCode": 80,
-  "versionName": "4.7.10",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.10/PieUI-v4.7.10.apk",
-  "sha256": "22ed5afc9b06391f7fe29fdee766592a7abd186b42055d76d054e3c7fe96f807",
-  "sizeBytes": 46192599,
-  "changelog": "1. 修正部分預裝 PieUI 的車機在開啟 Google 地圖小窗前就顯示不支援的問題。重新載入時會保留原小窗。\n2. 若 Google 地圖已在背景執行，符合條件時可點「移到小窗」接續使用。其他螢幕正在使用地圖時，會先提示。\n3. 新增原車 GPS 優先模式。可到「設定 → 行車與連線 → GPS 來源與診斷」開啟「原車優先」。原車訊號中斷時，PieUI 可改用有效的系統定位。\n4. 限工程機測試。請停妥車輛、備份設定並結束導航後再更新。"
+  "versionCode": 81,
+  "versionName": "4.7.11",
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.11/PieUI-v4.7.11.apk",
+  "sha256": "a88a46130c95b484b4ed065820bc844d8665c39a6def7baeaf3eb38a3a4dc5b8",
+  "sizeBytes": 46303191,
+  "changelog": "1. 改善 YouTube、YouTube Music 與其他 App 的首頁小窗相容性。符合條件的背景 App 可點「移到小窗」接續使用。\n2. 在「設定 → 行車與連線 → 小窗診斷」可逐一試開 App，查看畫面更新和播放狀態。\n3. EQ 提供 16 組音場。點選目前音場展開分類，選完自動收合。新增電影對白、夜間追劇及 YouTube 日常影片。\n4.「進階調音」可選外接 DSP 輕調、音色強度或依播放中的 App 自動切換音場。自動切換預設關閉。\n5. 限工程機測試。請停妥車輛、結束導航並備份設定後再更新。"
 }
