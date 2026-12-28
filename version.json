@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "tw.carlauncher.applepie",
-  "versionCode": 87,
-  "versionName": "4.7.17",
-  "sha256": "405c724cc7d79389c8f865e02087b7d4ca90109eb73783f5b15c14abfb698669",
-  "sizeBytes": 48257522,
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.17/PieUI-v4.7.17.apk",
-  "changelog": "1. 日常音場更名為「原聲模式」和「ApplePie 精調」，保留原有調音與設定。\n2. 進階調音的軟體輸出音量可調至 +10 dB。超過 +3 dB 可能破音，請先調低車機音量。無法確認限幅保護時不放大。\n3. Debug 問題回報可核對 EQ 設定，分辨小窗啟動和觸控失敗原因。測試 App 名稱與版本預設不附上，預覽後同意才上傳。\n4. 沿用 Android 公開測試簽章，限相容工程車機。請停車、結束導航並備份後再更新。"
+  "versionCode": 88,
+  "versionName": "4.7.18",
+  "sha256": "89331ee31707d4ec3a83178350438950c1b35962f537cc05bf0a2b3189386416",
+  "sizeBytes": 48294386,
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.18/PieUI-v4.7.18.apk",
+  "changelog": "1. PieUI 可單獨調音。安裝 PieEQ 1.1.0 以上版本後，點桌面的 EQ 就能直接開啟 PieEQ，內建音效會暫停處理。\n2. 音效開關、十段等化器、軟體音量、播放器設定與自訂音場會在車機上同步。移除 PieEQ 後，內建 EQ 會沿用最後同步完成的設定。\n3. 已安裝 PieEQ 1.0.0 的車主，請先關閉舊版音效，再更新兩款 App。請停妥車輛、結束導航並備份後再安裝。\n4. 沿用 Android 公開測試簽章，限相容工程車機。"
 }
