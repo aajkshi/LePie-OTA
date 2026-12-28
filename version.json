@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "tw.carlauncher.applepie",
-  "versionCode": 84,
-  "versionName": "4.7.14",
-  "sha256": "0e0c6cb1016dbadd1d671b5d3d6d787ccc184fd88daf9cfcaba4ca28068d81cc",
-  "sizeBytes": 48040434,
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.14/PieUI-v4.7.14.apk",
-  "changelog": "1. 在「設定 → 插件」單獨安裝 PieMaps、PieShare、PieRemote，或按「全部安裝」逐一確認。保留已安裝的 App 和原廠 PieRemote。\n2. EQ 點音場卡片再選日常、電影、影片或音樂。進階調音預設收合，移除輸出方式和音樂強度。顯示音效引擎狀態，保留 10 段等化器。\n3. 星軌座艙支援多組捷徑和 App 名稱。切換樣式時清理舊小窗。\n4. 台灣天氣改用中央氣象署資料，可查看預報、特報和雷達圖。需網路與定位。\n5. 從 NAVLYNX 更新站取得版本和安裝檔，連線中斷可改用 GitHub。沿用工程測試簽章，限相容工程車機。請停車、結束導航並備份後更新。"
+  "versionCode": 85,
+  "versionName": "4.7.15",
+  "sha256": "7893b003817eb57fe6275803b7e040dcf2090c55a7c59883b6541162781e265f",
+  "sizeBytes": 48175602,
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.15/PieUI-v4.7.15.apk",
+  "changelog": "1. EQ「進階調音」加入獨立的軟體輸出音量。每次調整 0.5 dB，預設 0 dB。放大時開啟限幅保護，未支援限幅的音效引擎只可調低。建議從低音量開始試聽。\n2. 移除首頁狀態列的記憶分割捷徑和「桌面管理」入口。可從應用程式開啟記憶分割，桌面鎖定移至「設定 → 顯示」。\n3. 新增問題回報，可檢查小窗、權限與應用程式狀態。預覽並同意後才會上傳，診斷檔保留 7 天。\n4. 沿用 Android 公開測試簽章，限相容工程車機。請停車、結束導航並備份後再更新。"
 }
