@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "packageName": "tw.carlauncher.pieremote.classic",
+  "versionCode": 22,
+  "versionName": "1.4.8",
+  "sha256": "f3e6196d6b5b85f1cce1e75d20c92d9213a212a66bf180d4b2925d73eef6c2ac",
+  "sizeBytes": 31162382,
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/pieremote-v1.4.8/PieRemote-1.4.8-classic.apk",
+  "changelog": "新增「設定 → 檢查更新」。掃碼 5 秒後自動配對，分享螢幕仍須在車機確認。若要保留 1.4.6，請安裝並存版。"
+}
