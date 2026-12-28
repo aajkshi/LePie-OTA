@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "packageName": "tw.navlynx.pieeq",
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "sha256": "a54d09b39626bd39e5651710d3523bd18ba552224a91cf781864fbab6219663d",
+  "sizeBytes": 2185705,
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/pieeq-v1.1.1/PieEQ-v1.1.1.apk",
+  "changelog": "1. 在「進階調音」點「檢查更新」即可確認版本，下載後由 Android 提示安裝。請先停妥車輛再操作。\n2. 保留獨立調音功能。搭配 PieUI 4.7.18 以上版本，音場會在車機上同步，移除 PieEQ 後會自動恢復內建 EQ。\n3. 1.0.0 與 1.1.0 需先手動覆蓋安裝一次。更新後可直接在 PieEQ 檢查後續版本。"
+}
