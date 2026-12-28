@@ -1,8 +1,10 @@
 {
-  "versionCode": 82,
-  "versionName": "4.7.12",
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.12/PieUI-v4.7.12.apk",
-  "sha256": "d9e971d194c7e7b8aa517dbb9aa6f79d68e0a65c450ed8d7414409a3085779d7",
-  "sizeBytes": 46364627,
-  "changelog": "1.「競速儀表」與「雙環儀表」可輕點錶面切換指針或數位樣式。雙環的車速錶和時鐘可分別設定，重開後保留選擇。\n2. 長按里程或車速錶，確認後才會將本次里程歸零。\n3. 第 12 款更名為「全景座艙」。可在桌面樣式選 App，也可按首頁左上角「換 App」。改善短螢幕側欄顯示。\n4. 天氣改用有效定位查詢，移動到其他區域會重新取得氣溫。未取得資料時顯示 --°。\n5. 精簡「行車與連線」設定，收起診斷與地圖管理入口。\n6. 限工程機測試。請停妥車輛、結束導航並備份設定後再更新。"
+  "schema": 1,
+  "packageName": "tw.carlauncher.applepie",
+  "versionCode": 84,
+  "versionName": "4.7.14",
+  "sha256": "0e0c6cb1016dbadd1d671b5d3d6d787ccc184fd88daf9cfcaba4ca28068d81cc",
+  "sizeBytes": 48040434,
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.14/PieUI-v4.7.14.apk",
+  "changelog": "1. 在「設定 → 插件」單獨安裝 PieMaps、PieShare、PieRemote，或按「全部安裝」逐一確認。保留已安裝的 App 和原廠 PieRemote。\n2. EQ 點音場卡片再選日常、電影、影片或音樂。進階調音預設收合，移除輸出方式和音樂強度。顯示音效引擎狀態，保留 10 段等化器。\n3. 星軌座艙支援多組捷徑和 App 名稱。切換樣式時清理舊小窗。\n4. 台灣天氣改用中央氣象署資料，可查看預報、特報和雷達圖。需網路與定位。\n5. 從 NAVLYNX 更新站取得版本和安裝檔，連線中斷可改用 GitHub。沿用工程測試簽章，限相容工程車機。請停車、結束導航並備份後更新。"
 }
