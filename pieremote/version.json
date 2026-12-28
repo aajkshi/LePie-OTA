@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "packageName": "tw.carlauncher.pieremote.classic",
+  "versionCode": 19,
+  "versionName": "1.4.6",
+  "sha256": "ff7d5e01ea03561f2ff12cbc42f410e5a882451f8f710d39a39c0dff80868dc3",
+  "sizeBytes": 31186948,
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/pieremote-v1.4.6/PieRemote-v1.4.6.apk",
+  "changelog": "適用 Android 11 以上的手動安裝測試版。在手機同屏前，請依畫面授權螢幕分享與觸控。已配備原廠 PieRemote 的車機請保留原廠版。"
+}
