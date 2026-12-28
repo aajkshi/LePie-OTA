@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "tw.carlauncher.applepie",
-  "versionCode": 85,
-  "versionName": "4.7.15",
-  "sha256": "7893b003817eb57fe6275803b7e040dcf2090c55a7c59883b6541162781e265f",
-  "sizeBytes": 48175602,
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.15/PieUI-v4.7.15.apk",
-  "changelog": "1. EQ「進階調音」加入獨立的軟體輸出音量。每次調整 0.5 dB，預設 0 dB。放大時開啟限幅保護，未支援限幅的音效引擎只可調低。建議從低音量開始試聽。\n2. 移除首頁狀態列的記憶分割捷徑和「桌面管理」入口。可從應用程式開啟記憶分割，桌面鎖定移至「設定 → 顯示」。\n3. 新增問題回報，可檢查小窗、權限與應用程式狀態。預覽並同意後才會上傳，診斷檔保留 7 天。\n4. 沿用 Android 公開測試簽章，限相容工程車機。請停車、結束導航並備份後再更新。"
+  "versionCode": 86,
+  "versionName": "4.7.16",
+  "sha256": "609ac7073bd6797ba096b48d3fc81100f1a54a250731f823a856e0bda4ec5788",
+  "sizeBytes": 48212466,
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.16/PieUI-v4.7.16.apk",
+  "changelog": "1. 診斷工具改成獨立全頁。從系統設定或安裝畫面返回時可繼續操作，離開前會先確認。\n2. 一般安裝和相容的系統預裝版共用更新。可查看安裝方式、小窗及觸控授權。無法固定 App 時，請改選其他 App 或使用內建 PieMaps。\n3. 切換桌面樣式時回收舊小窗，減少重複計時、狀態查詢與背景畫面更新。保留播放及里程紀錄。\n4. 沿用 Android 公開測試簽章，限相容工程車機。請停車、結束導航並備份後再更新。"
 }
