@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "tw.carlauncher.applepie",
-  "versionCode": 97,
-  "versionName": "4.7.27",
-  "sha256": "5f9cd1eb46abd1b99cbb131ac55402e8efbd3da6b3459f8fef726d4c74f6978d",
-  "sizeBytes": 49478212,
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.27/PieUI-v4.7.27.apk",
-  "changelog": "1. 打開 EQ 的「我的音場」，就能查看已儲存的組數、搜尋名稱。點鉛筆可重新命名、複製或刪除。\n2. 點「管理」，把常用音場置頂，或用箭頭調整順序。改名時會保留原本的 App 指定。\n3. 在「備份與還原」匯出調音、音場及本機收藏。匯入前可預覽，還原後可立即復原。兩款都有安裝時，請先更新 PieUI 再更新 PieEQ 1.2.5。"
+  "versionCode": 99,
+  "versionName": "4.7.29",
+  "sha256": "48dd36d39c80f735f4a9edd6768df0cdd3315f093f9a84866a58edfffdc40f27",
+  "sizeBytes": 66488721,
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.29/PieUI-v4.7.29.apk",
+  "changelog": "1. 適用於 Android 11 以上的指定 ApplePie 機型。更新前請先備份桌面。若同時安裝 PieEQ，請先更新 PieUI。\n2. 從桌面開啟 EQ，點選駕駛座、副駕駛座或全車平衡。也能在「車速自動音量」比較四種模式。\n3. 在「自動切換」替播放器和輸出裝置指定音場。兩者都有設定時，優先使用 App 專屬音場。分享音場請選「建立短碼」。\n4. 內建 PieRemote 同屏控制、PieShare 快傳與 PieMaps Lite。改善小窗重新載入和 PieMaps 安裝提示。小窗與觸控支援依車機和 App 而定。"
 }
