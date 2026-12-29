@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "tw.carlauncher.applepie",
-  "versionCode": 88,
-  "versionName": "4.7.18",
-  "sha256": "89331ee31707d4ec3a83178350438950c1b35962f537cc05bf0a2b3189386416",
-  "sizeBytes": 48294386,
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.18/PieUI-v4.7.18.apk",
-  "changelog": "1. PieUI 可單獨調音。安裝 PieEQ 1.1.0 以上版本後，點桌面的 EQ 就能直接開啟 PieEQ，內建音效會暫停處理。\n2. 音效開關、十段等化器、軟體音量、播放器設定與自訂音場會在車機上同步。移除 PieEQ 後，內建 EQ 會沿用最後同步完成的設定。\n3. 已安裝 PieEQ 1.0.0 的車主，請先關閉舊版音效，再更新兩款 App。請停妥車輛、結束導航並備份後再安裝。\n4. 沿用 Android 公開測試簽章，限相容工程車機。"
+  "versionCode": 91,
+  "versionName": "4.7.21",
+  "sha256": "ecdbb7886dc6a9407a1317b1de341e553c9c66491de68506c64d1188276e0146",
+  "sizeBytes": 48495080,
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.21/PieUI-v4.7.21.apk",
+  "changelog": "1. 內建 EQ 新增座位焦點、四段行車動態和車速連動。車速連動預設關閉，高增益會先提醒。已安裝 PieEQ 1.1.1 的車機仍沿用該版調音功能。\n2. 可分別設定開機和接上 HDMI 時是否開啟同屏控制。兩種 PieRemote 都有安裝時，可自動選版或自行指定。\n3. 內建地圖可記住上次位置和縮放比例。尚未取得定位時會標示上次位置。\n4. 請先停妥車輛、結束導航，並在「設定 → 備份與更新」備份後再安裝。"
 }
