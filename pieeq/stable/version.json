@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "tw.navlynx.pieeq",
-  "versionCode": 10,
-  "versionName": "1.2.5",
-  "sha256": "b59f3e0a20f23ce098789a63ae8e316c441f405c5c3df3204a176a7f156f14be",
-  "sizeBytes": 2648637,
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/pieeq-v1.2.5/PieEQ-v1.2.5.apk",
-  "changelog": "1. 打開音場清單，選「我的」查看組數、搜尋音場。點鉛筆可重新命名、複製或刪除。\n2. 點「管理」即可置頂或調整順序。改名時保留 App 指定，刪除前會顯示受影響的 App 數量。\n3. 在「備份與還原」一次匯出調音、軟體音量、自訂音場、排序、置頂、App 指定與本機收藏。還原前可預覽，完成後可立即復原。同時安裝 PieUI 時，請先更新 PieUI 至 4.7.27。"
+  "versionCode": 12,
+  "versionName": "1.3.1",
+  "sha256": "4ce210bb26b9a6964ff1f60a96b1c04abb5a5af9e33a04defc9b05c3bc263e69",
+  "sizeBytes": 3054191,
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/pieeq-v1.3.1/PieEQ-v1.3.1.apk",
+  "changelog": "1. 手機直式與車機橫式都能調音。拖曳音色盤微調音色，在「聆聽環境」選座位，比較四種車速自動音量模式。\n2. 「App 專屬音場」可新增或移除播放器。「裝置專屬音場」可為喇叭、藍牙、有線耳機、USB 音效卡和 HDMI 分別設定音場。兩者都有設定時，以 App 優先。\n3. 選「建立短碼」分享音場，也可用離線碼。到「一般設定」查看版本、線上更新，或檢查診斷紀錄後用電子郵件回報。\n4. 若同時安裝兩款 App，請先更新 PieUI 至 4.7.29，再更新 PieEQ。由 PieUI 處理車速與調音。"
 }
