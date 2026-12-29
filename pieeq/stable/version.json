@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "packageName": "tw.navlynx.pieeq",
+  "versionCode": 5,
+  "versionName": "1.2.0",
+  "sha256": "e3df05e8af6aa62f95bfe0429b2414126aee7ad55f2d32d1d3b6d212ff598fb6",
+  "sizeBytes": 2251243,
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/pieeq-v1.2.0/PieEQ-v1.2.0.apk",
+  "changelog": "1. 新增座位焦點、四段行車動態及音量增益提醒。部分功能依車機音效支援而定。\n2. 搭配 PieUI 4.7.22，可同步音場並使用車速連動。車速連動預設關閉。\n3. 舊版請先另存設定。若也有 PieUI，請先更新至 4.7.22 並確認已同步。移除舊 PieEQ 後，再從官網安裝 1.2.0。往後可在「進階調音」的「更多設定」檢查更新。"
+}
