@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "tw.navlynx.pieeq",
-  "versionCode": 9,
-  "versionName": "1.2.4",
-  "sha256": "2e41a3c7a64a46a052afd2a4300756a0c85e37b7ddbfeb1ab148528bfb0add06",
-  "sizeBytes": 2599485,
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/pieeq-v1.2.4/PieEQ-v1.2.4.apk",
-  "changelog": "1. 在「音場」打開音場清單，選「我的」。可分享八碼、複製離線碼或讓手機掃 QR Code。\n2. 新增 ApplePie 推薦、原音與新音場試聽、收藏、匯入及同名保護。前往「更多」查看分享次數、撤銷八碼或備份檔案。\n3. App 專屬音場可指定自己的播放器。若同時安裝 PieUI，請先更新到 4.7.26。單獨使用可直接更新。"
+  "versionCode": 10,
+  "versionName": "1.2.5",
+  "sha256": "b59f3e0a20f23ce098789a63ae8e316c441f405c5c3df3204a176a7f156f14be",
+  "sizeBytes": 2648637,
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/pieeq-v1.2.5/PieEQ-v1.2.5.apk",
+  "changelog": "1. 打開音場清單，選「我的」查看組數、搜尋音場。點鉛筆可重新命名、複製或刪除。\n2. 點「管理」即可置頂或調整順序。改名時保留 App 指定，刪除前會顯示受影響的 App 數量。\n3. 在「備份與還原」一次匯出調音、軟體音量、自訂音場、排序、置頂、App 指定與本機收藏。還原前可預覽，完成後可立即復原。同時安裝 PieUI 時，請先更新 PieUI 至 4.7.27。"
 }
