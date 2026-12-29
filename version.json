@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "tw.carlauncher.applepie",
-  "versionCode": 93,
-  "versionName": "4.7.23",
-  "sha256": "930286b49dc0e6318695a06f46751d8341f845bde620a6f6cc1a8bcf09cb70bf",
-  "sizeBytes": 48568818,
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.23/PieUI-v4.7.23.apk",
-  "changelog": "1. 同時安裝 PieEQ 1.2.1 時，由 PieUI 負責調音和提供車速。從任一邊調整，兩邊都能沿用設定。\n2. 點 ⓘ 可查看功能說明。在「進階調音」選「專業調音」，展開「輸入音量調整」即可調整前級衰減。\n3. 若有使用 PieEQ，請先更新 PieUI，再更新 PieEQ。只有 PieUI 也能直接使用內建 EQ。請停妥車輛後再操作。"
+  "versionCode": 96,
+  "versionName": "4.7.26",
+  "sha256": "90f6d54f2801d277cc21ccc03478987fd3cc973c54e6adf88944db85506688de",
+  "sizeBytes": 49363524,
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.26/PieUI-v4.7.26.apk",
+  "changelog": "1. 在 EQ「我的音場」分享自己的調音，或輸入朋友的八碼與離線碼。內建六組 ApplePie 推薦音場。\n2. 比較原音和新音場，喜歡再收藏或儲存。同名不同音色會另存副本。連網分享可查看次數與撤銷。\n3. App 專屬音場可指定自己的播放器。若兩款都有安裝，請先更新 PieUI 再更新 PieEQ 1.2.4。停車後再操作。"
 }

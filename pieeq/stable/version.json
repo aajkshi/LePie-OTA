@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "tw.navlynx.pieeq",
-  "versionCode": 6,
-  "versionName": "1.2.1",
-  "sha256": "fe8d3ae3a29ea4824200cdb8db8d81ebe7e783be97e0429a705e4ac49529cb7e",
-  "sizeBytes": 2300395,
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/pieeq-v1.2.1/PieEQ-v1.2.1.apk",
-  "changelog": "1. 單獨使用 PieEQ 時，可在「車速自動音量」選擇強度並允許精確位置。使用車機 GPS 取得車速，不記錄位置或行車路線。此功能預設關閉。\n2. 搭配 PieUI 4.7.23 時，車速和調音由 PieUI 管理。可直接在 PieEQ 調整，不必重複開啟定位。\n3. 點 ⓘ 可查看功能說明。前級衰減移到「專業調音」的「輸入音量調整」。若兩款都有安裝，請先更新 PieUI。PieEQ 1.2.0 可直接更新。"
+  "versionCode": 9,
+  "versionName": "1.2.4",
+  "sha256": "2e41a3c7a64a46a052afd2a4300756a0c85e37b7ddbfeb1ab148528bfb0add06",
+  "sizeBytes": 2599485,
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/pieeq-v1.2.4/PieEQ-v1.2.4.apk",
+  "changelog": "1. 在「音場」打開音場清單，選「我的」。可分享八碼、複製離線碼或讓手機掃 QR Code。\n2. 新增 ApplePie 推薦、原音與新音場試聽、收藏、匯入及同名保護。前往「更多」查看分享次數、撤銷八碼或備份檔案。\n3. App 專屬音場可指定自己的播放器。若同時安裝 PieUI，請先更新到 4.7.26。單獨使用可直接更新。"
 }
