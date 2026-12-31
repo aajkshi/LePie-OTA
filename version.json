@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "tw.carlauncher.applepie",
-  "versionCode": 99,
-  "versionName": "4.7.29",
-  "sha256": "48dd36d39c80f735f4a9edd6768df0cdd3315f093f9a84866a58edfffdc40f27",
-  "sizeBytes": 66488721,
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v4.7.29/PieUI-v4.7.29.apk",
-  "changelog": "1. 適用於 Android 11 以上的指定 ApplePie 機型。更新前請先備份桌面。若同時安裝 PieEQ，請先更新 PieUI。\n2. 從桌面開啟 EQ，點選駕駛座、副駕駛座或全車平衡。也能在「車速自動音量」比較四種模式。\n3. 在「自動切換」替播放器和輸出裝置指定音場。兩者都有設定時，優先使用 App 專屬音場。分享音場請選「建立短碼」。\n4. 內建 PieRemote 同屏控制、PieShare 快傳與 PieMaps Lite。改善小窗重新載入和 PieMaps 安裝提示。小窗與觸控支援依車機和 App 而定。"
+  "versionCode": 103,
+  "versionName": "5.0.12",
+  "sha256": "960168c701828da8d3712c10e3d8bd8aa4dbf29b143a26a34a47cdfd0d953d90",
+  "sizeBytes": 63163803,
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v5.0.12/PieUI-v5.0.12.apk",
+  "changelog": "1. 僅適用 Android 11 以上的 ARM 架構 ApplePie 車機。請停車後更新。從 4.7.29 升級前請先備份桌面，舊版配置不會自動轉入。\n2. 新增 Google Maps 快捷鍵。可查看國道路況，手動選擇起訖點估算行車時間。調整日期顯示，移除「隨行分屏」。\n3. 首次使用離線圖資需下載約 48.3 MB。已下載的圖資會在更新時保留。"
 }
