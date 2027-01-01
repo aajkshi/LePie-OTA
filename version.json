@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "tw.carlauncher.applepie",
-  "versionCode": 106,
-  "versionName": "5.0.15",
-  "sha256": "de63cec3de469073fe1c7f9735c2916a782d4ca7bc51d0f95630eee7cfdc0780",
-  "sizeBytes": 69564625,
-  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v5.0.15/PieUI-v5.0.15.apk",
-  "changelog": "1. 桌面會記住選定的樣式。調整 App 圖示載入和時鐘小窗顯示，小窗功能依車機支援而定。\n2. 用旋鈕或方向鍵移動時，橘框會標出目前選項。按住確認鍵不會重複觸發。\n3. 開機接續音樂會等原播放器就緒，再送一次播放指令。實際接續依播放器和權限而定。\n4. 調整 PieMaps 拖曳、縮放與返回桌面的顯示。更新會保留已下載的台灣圖資，缺少的部分請連網補齊。Google Maps 需另行安裝。\n5. PieMaps 優先使用系統中文語音。無法使用時，改播 13 段由 AI 生成的 VoAI「樂晰」國語備援提示。可在「圖層 → 導航與語音」試聽。\n6. 適用 Android 11 以上的 ARM 架構 ApplePie 車機。請停妥車輛後再更新。從 4.7.29 升級前請先備份桌面，舊版配置不會自動轉入。"
+  "versionCode": 107,
+  "versionName": "5.0.16",
+  "sha256": "5860f4da2522eb2a250ec1fb84d2c5cc6cbf09354333e7c77370dd30d2206cae",
+  "sizeBytes": 61233259,
+  "apkUrl": "https://github.com/aajkshi/LePie-OTA/releases/download/v5.0.16/PieUI-v5.0.16.apk",
+  "changelog": "1. 調整旋鈕操作、權限提示和設定畫面。\n2. 調整 PieRemote 同屏控制首次開啟時的顯示，並改善 PieShare 的檔案傳送流程。\n3. 簡化 PieMaps 離線圖資管理。台灣底圖與汽車路網更新至 20261231，沿用 20261220 搜尋索引。支援下載與匯入，未提供圖資匯出。\n4. 如果 5.0.15 已啟動保護機制，升級後仍顯示「桌面暫時無法開啟」時，請按「再試一次」。\n5. 適用 Android 11 以上的 ARM 架構 ApplePie 車機。請停妥車輛後再更新。從 4.7.29 升級前請先備份桌面，舊版配置不會自動轉入。"
 }
